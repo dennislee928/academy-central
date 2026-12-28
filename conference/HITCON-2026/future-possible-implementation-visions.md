@@ -86,7 +86,7 @@ So is Lecture 4's identity swap.
 Two decades of ASLR, stack cookies, CFI, sandboxing and memory-safe languages have
 made memory corruption genuinely expensive. None of that defends a component that
 is asked to do something harmful *through its documented interface*. Logic bugs
-have no mitigation class, no compiler flag, and — crucially — no fuzzer that finds
+have no mitigation class, no/st compiler flag, and — crucially — no fuzzer that finds
 them reliably.
 
 **繁體中文 —** 第九講最能說明這一點：四個串聯漏洞、零記憶體破壞、零 AI 輔助，純粹
