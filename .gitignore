@@ -46,5 +46,6 @@ scripts/auto_commit.sh
 CCSP/temp.md
 CCSP/temp/CCSP_gap_remediation_handout_flashcards_2026-11-05.md
 
-# local-only study notes (never commit)
-daily-study/_*/
+
+# Playwright browser profiles hold sign-in cookies
+.pw-user-data/
