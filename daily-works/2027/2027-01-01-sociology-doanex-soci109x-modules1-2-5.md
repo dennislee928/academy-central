@@ -12,7 +12,7 @@ est_minutes: 35
 
 # DoaneX SOCI-109x Fundamentals of Sociology｜Modules 1, 2, 5
 
-本篇接續先前的[社會學的想像](2027-01-01-other-worthwhile-sociology-sociological-imagination.md)，整理 DoaneX 社會學入門課程中模組 1、2、5 的 11 個單元，重點是三大理論視角，以及文化、社會化和社會階級。文中的課程內容皆依課程筆記轉述。
+本篇接續先前的[社會學的想像](daily-works/2027/2027-01-01-other-worthwhile-sociology-sociological-imagination.md)，整理 DoaneX 社會學入門課程中模組 1、2、5 的 11 個單元，重點是三大理論視角，以及文化、社會化和社會階級。文中的課程內容皆依課程筆記轉述。
 
 **閱讀範圍說明：** Why Have Sociology? 只讀到文字，該頁影片的逐字稿當時沒有載入，因此**未讀**。已讀文字只從 Herbert Spencer 的立場描述他和 Auguste Comte 的分歧，沒有獨立說明 Comte 自己的理論，也只列出 Karl Marx、Emile Durkheim 和 Max Weber 為主要奠基者。研究方法頁面另附的延伸連結**未讀**。課程的 quizzes、papers 和 final exam 都沒有打開。已讀單元沒有明確介紹 sociological imagination（社會學的想像），也沒有提到 C. Wright Mills；這個概念請參考上面連結的先前文件。旁聽權限的到期日是 2027-01-08。
 
@@ -135,11 +135,11 @@ est_minutes: 35
 </details>
 
 ## 6. 和既有領域的連結
-- [社會學的想像](2027-01-01-other-worthwhile-sociology-sociological-imagination.md)：先前那篇用 Mills 的概念，把個人困擾和公共議題連起來。本課程已讀單元沒有討論這個概念，但提供了三大理論視角，可以進一步分析公共議題。例如，若許多初階工程師都因夜間告警而離職，可以同時從組織制度、權限分配和團隊互動來理解。
-- [HarvardX Tech Ethics](2027-01-01-philosophy-ethics-harvardx-tech-ethics.md)：Tech Ethics 第 4 章提到內群體和外群體，以及社群媒體如何留住使用者注意力。本課程把社群媒體列為社會化媒介之一，可以補充說明這些平台如何長期傳遞價值和行為規範。
-- [HarvardX Justice Today](2027-01-01-philosophy-ethics-harvardx-justice-today-wk1-2.md)：Justice Today 討論支付能力和需求的差別。本課程用 property、power 和 prestige 描述社會階級，Titanic 的數字則顯示階級差異可能和危險情況下的生存機會有關。衝突論可以用來分析這類不平等。
+- [社會學的想像](daily-works/2027/2027-01-01-other-worthwhile-sociology-sociological-imagination.md)：先前那篇用 Mills 的概念，把個人困擾和公共議題連起來。本課程已讀單元沒有討論這個概念，但提供了三大理論視角，可以進一步分析公共議題。例如，若許多初階工程師都因夜間告警而離職，可以同時從組織制度、權限分配和團隊互動來理解。
+- [HarvardX Tech Ethics](daily-works/2027/2027-01-01-philosophy-ethics-harvardx-tech-ethics.md)：Tech Ethics 第 4 章提到內群體和外群體，以及社群媒體如何留住使用者注意力。本課程把社群媒體列為社會化媒介之一，可以補充說明這些平台如何長期傳遞價值和行為規範。
+- [HarvardX Justice Today](daily-works/2027/2027-01-01-philosophy-ethics-harvardx-justice-today-wk1-2.md)：Justice Today 討論支付能力和需求的差別。本課程用 property、power 和 prestige 描述社會階級，Titanic 的數字則顯示階級差異可能和危險情況下的生存機會有關。衝突論可以用來分析這類不平等。
 - 雲端與資安實務：Dennis 做 blameless postmortem 或設計 SOC 的交接流程時，可以把告警和事件紀錄當作量化資料，再用訪談了解工程師如何理解告警的嚴重程度。引入新工具時，也要注意新人需要透過團隊文化學習未寫下的規則。
-- 開源供應鏈：開源專案的維護者和貢獻者權限不同。從衝突論看，少數人掌握合併和發布權限，和 [SLSA 供應鏈完整性](2027-01-01-security-slsa-supply-chain-provenance.md)所關心的建置與發布信任問題可以一起考慮；這是本文的延伸分析。
+- 開源供應鏈：開源專案的維護者和貢獻者權限不同。從衝突論看，少數人掌握合併和發布權限，和 [SLSA 供應鏈完整性](daily-works/2027/2027-01-01-security-slsa-supply-chain-provenance.md)所關心的建置與發布信任問題可以一起考慮；這是本文的延伸分析。
 - Glasgow 未來的學習：Dennis 到 Scotland 求學時，可以用 culture shock 和 cultural relativism 理解課堂討論、小組合作和日常溝通的差異，先觀察當地習慣的脈絡，再調整自己的做法。
 
 ## 7. 來源

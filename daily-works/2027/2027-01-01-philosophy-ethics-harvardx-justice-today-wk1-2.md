@@ -12,7 +12,7 @@ est_minutes: 35
 
 # HarvardX MMM Justice Today｜Sections 1-2: Linestanding, Price Gouging
 
-本篇接續[供給、需求與市場均衡](2027-01-01-economics-behavioural-supply-demand-equilibrium.md)：那篇說明價格如何隨供需變動，這兩節則由 Michael Sandel 帶領討論，哪些東西適合用價格分配。文中觀點皆依課程筆記轉述。
+本篇接續[供給、需求與市場均衡](daily-works/2027/2027-01-01-economics-behavioural-supply-demand-equilibrium.md)：那篇說明價格如何隨供需變動，這兩節則由 Michael Sandel 帶領討論，哪些東西適合用價格分配。文中觀點皆依課程筆記轉述。
 
 **閱讀範圍說明：** 第 1、2 節列出的外部延伸閱讀全部**未讀**。第 1 節的 Moral Dilemma Poll，以及第 2 節的 Check for Understanding Questions，都是旁聽權限下鎖定的計分作業，本篇不涉及這些內容。旁聽權限的到期日是 2027-01-08。
 
@@ -123,12 +123,12 @@ est_minutes: 35
 </details>
 
 ## 6. 和既有領域的連結
-- [供給、需求與市場均衡](2027-01-01-economics-behavioural-supply-demand-equilibrium.md)：OpenStax 的需求定義同時包含需要或想要，以及支付能力，正好對應本篇支付意願和需求的區別。那篇沒有討論價格管制，本篇的災害後限制漲價補充了這個面向：價格若被固定在均衡以下，會出現短缺，接下來仍要決定用排隊、依需求或其他方式分配。
+- [供給、需求與市場均衡](daily-works/2027/2027-01-01-economics-behavioural-supply-demand-equilibrium.md)：OpenStax 的需求定義同時包含需要或想要，以及支付能力，正好對應本篇支付意願和需求的區別。那篇沒有討論價格管制，本篇的災害後限制漲價補充了這個面向：價格若被固定在均衡以下，會出現短缺，接下來仍要決定用排隊、依需求或其他方式分配。
 - 雲端定價：Dennis 使用依用量計費或 spot instances 時，可以把價格視為資源稀缺的訊號。Spot instances 通常適用於可中斷、可延後的工作；自動調整價格若用在一般的批次運算，和用在事故期間的關鍵服務，倫理考量並不相同。這是本文的延伸分析，課程沒有討論雲端服務。
 - 資安與事故應變：雲端區域中斷或資安事件發生時，若緊急支援、備援容量或事件回應服務只能由付得起高價的客戶取得，會出現和醫療分流相似的問題。可以事前訂好緊急優先順序，並記錄分配決策。
 - 英國簽證預約：英國留學需要申請學生簽證，而政府的簽證預約名額和課程中進入政府機構的機會有相似之處，都是個人必須透過公共程序取得的服務。可以用本篇的三個考量來檢驗假設情境：如果有人大量佔用簽證預約名額再高價轉賣，它是否能提升效率、誰會被排擠，以及轉賣者的行為反映什麼品格。課程本身沒有提到英國簽證，本文也未查證這類轉賣的現況或英國相關法規。
-- [規範倫理學的三種進路](2027-01-01-philosophy-ethics-three-approaches-normative-ethics.md)：以下是**我自己的對應**。追求整體效用的效率論點接近後果論；主張生存或基本醫療不應取決於市場，可以從義務論理解為不可因整體利益而違反的要求；Sandel 提出的品格和德行，則和德行倫理直接相關。
-- [HarvardX Tech Ethics 學習大綱](2027-01-01-philosophy-ethics-harvardx-tech-ethics.md)：同由 Sandel 帶領的 Tech Ethics 課程從 moral unease 出發，兩門課都能練習在意見不同時，把彼此競爭的價值分開討論。若雲端資源由演算法自動定價，還可以加上 Tech Ethics 所談的 transparency，要求業者說明調價依據。
+- [規範倫理學的三種進路](daily-works/2027/2027-01-01-philosophy-ethics-three-approaches-normative-ethics.md)：以下是**我自己的對應**。追求整體效用的效率論點接近後果論；主張生存或基本醫療不應取決於市場，可以從義務論理解為不可因整體利益而違反的要求；Sandel 提出的品格和德行，則和德行倫理直接相關。
+- [HarvardX Tech Ethics 學習大綱](daily-works/2027/2027-01-01-philosophy-ethics-harvardx-tech-ethics.md)：同由 Sandel 帶領的 Tech Ethics 課程從 moral unease 出發，兩門課都能練習在意見不同時，把彼此競爭的價值分開討論。若雲端資源由演算法自動定價，還可以加上 Tech Ethics 所談的 transparency，要求業者說明調價依據。
 - CCSP Domain 6（Legal, Risk and Compliance）：在設計雲端服務合約和緊急計價規則時，可以事先確認價格揭露、服務等級和中斷期間的責任，降低客戶爭議和合規風險。
 
 ## 7. 來源
