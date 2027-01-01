@@ -45,3 +45,6 @@ scripts/auto_commit.sh
 /CCSP/simulate-test/learnzapp
 CCSP/temp.md
 CCSP/temp/CCSP_gap_remediation_handout_flashcards_2026-11-05.md
+
+# local-only study notes (never commit)
+daily-study/_*/
