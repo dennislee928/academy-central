@@ -12,7 +12,7 @@ est_minutes: 45
 
 # UTAustinX UT.5.05x LAFF｜Week 12 Eigenvalues, Eigenvectors, and Diagonalization
 
-本篇接續[特徵值與特徵向量的基礎介紹](daily-works/2027/2027-01-01-mathematics-eigenvalues-eigenvectors.md)，重點放在反覆套用同一個矩陣時會發生什麼，以及矩陣很大時怎麼用迭代算出特徵方向。
+本篇接續[特徵值與特徵向量的基礎介紹](2027-01-01-mathematics-eigenvalues-eigenvectors.md)，重點放在反覆套用同一個矩陣時會發生什麼，以及矩陣很大時怎麼用迭代算出特徵方向。
 
 ## 1. 學習目標
 讀完本單元後，你應該能：

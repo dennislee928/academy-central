@@ -306,3 +306,20 @@
 | ESA Academy 訓練課程 | 不需登入 | 申請制，限符合資格的在學學生 | 申請 | 不適用 |
 | ESA Learn: Space for Everyone | 不需登入 | 需登入後 Enroll | ESA Learn 免費帳號 | 未驗證 |
 | iBiology 課程 | 不需登入 | eBook 與 YouTube 不需登入 | 只有教師資源需免費帳號 | 未驗證 |
+
+## 五、第二輪新增（2027-01-02）：mathematics，Singular Value Decomposition
+
+查核日期：2027-01-02（台北時間）。既有課程的後續單元不重複新增：MIT 18.06 可看第 29 講 [Singular value decomposition](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/)；David Austin 的 Understanding Linear Algebra 可看 [7.4 Singular Value Decompositions](https://math.libretexts.org/Bookshelves/Linear_Algebra/Understanding_Linear_Algebra_(Austin)/07%3A_The_Spectral_Theorem_and_singular_value_decompositions/7.04%3A_Singular_Value_Decompositions) 與 7.5。
+
+| 名稱 | 連結 | 提供者 | 程度 | 存取類型 | 是否需登入 | 語言 | 對 Dennis 的適合度 |
+|---|---|---|---|---|---|---|---|
+| 18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning（Gilbert Strang） | [MIT OCW](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/) | MIT OpenCourseWare | Undergraduate | free | 不需要 | English | 高。[Lecture 6](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/resources/lecture-6-singular-value-decomposition-svd/) 是 SVD，後續講次談低秩近似與最小平方，連結資料分析與機器學習 |
+| 18.06SC Linear Algebra：Singular Value Decomposition | [MIT OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/singular-value-decomposition/) | MIT OpenCourseWare | 未標示（自學版線性代數課程） | free | 不需要 | English | 中高。把 18.06 第 29 講影片與講義摘要、練習整理成自學單元 |
+| Linear Algebra with Applications（Nicholson）8.6 The Singular Value Decomposition | [LibreTexts](https://math.libretexts.org/Bookshelves/Linear_Algebra/Linear_Algebra_with_Applications_(Nicholson)/08%3A_Orthogonality/8.06%3A_The_Singular_Value_Decomposition) | University of Calgary 作者，LibreTexts 收錄 | 大學線性代數 | free | 不需要 | English | 中高。證明與計算步驟完整，也談 pseudoinverse |
+| Dive into Deep Learning 21.5 Singular Value Decomposition and Low-Rank Approximation | [D2L](https://d2l.ai/chapter_mdl-linear-algebra/mdl-svd-low-rank.html) | D2L.ai | 中階，需基礎線性代數 | free | 不需要 | English；另有[簡體中文版](https://zh.d2l.ai/chapter_mdl-linear-algebra/mdl-svd-low-rank.html) | 高。幾何直覺、低秩近似、條件數與 NumPy 程式，適合銜接軟體實作 |
+| Mathematical Foundations for Machine Learning | [NPTEL](https://nptel.ac.in/courses/106108702) | IISc Bangalore | 未標示；先備為中學與大學基礎數學 | free-to-audit | auditing 不需要帳號；保存進度需免費帳號 | English | 中高。第 4 週有 SVD 及其解釋；證書考試需付費，不必購買 |
+
+2027-01-02 未列入：
+
+- edX「UTAustinX: Advanced Linear Algebra: Foundations to Frontiers」：課程內容包含 SVD，但當天開啟的課程頁只顯示證書與課程介紹，沒有明確顯示免費旁聽選項，存取條件未驗證。
+- 臺大開放式課程「線性代數」：資源列表沒有看到 SVD 專題單元，因此未另外新增。
